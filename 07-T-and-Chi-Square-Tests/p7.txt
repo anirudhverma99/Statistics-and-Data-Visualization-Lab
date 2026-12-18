@@ -1,0 +1,6 @@
+72.66666666666667 4.39696865275764 6.5 -7.1
+TtestResult(statistic=np.float64(2.1009029257555643), pvalue=np.float64(0.05950721848799304), df=np.int64(11)) TtestResult(statistic=np.float64(2.864860379600361), pvalue=np.float64(0.010297000746280104), df=np.float64(18.0))
+TtestResult(statistic=np.float64(-22.577954844135466), pvalue=np.float64(1.5544686945906314e-09), df=np.int64(9))
+Power_divergenceResult(statistic=np.float64(5.16), pvalue=np.float64(0.3966674666097388)) 11.070497693516351
+20.28 6.6896222261718615e-06 1 [[ 50. 150.]
+ [ 50. 150.]] 0.22516660498395405
